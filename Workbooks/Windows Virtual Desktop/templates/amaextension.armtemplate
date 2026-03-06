@@ -26,7 +26,7 @@
                   "name": "[concat(parameters('virtualMachines')[copyIndex()],'/',parameters('extensionNames')[copyIndex()])]",
                   "location": "[parameters('vmLocations')[copyIndex()]]",
                   "copy": {
-                    "name": "vmextensioncopy",
+                    "name": "vmextensioncopyArc",
                     "count": "[length(parameters('virtualMachines'))]"
                   },
                   "properties": {
@@ -44,7 +44,7 @@
                   "name": "[concat(parameters('virtualMachines')[copyIndex()],'/',parameters('extensionNames')[copyIndex()])]",
                   "location": "[parameters('vmLocations')[copyIndex()]]",
                   "copy": {
-                    "name": "vmextensioncopy",
+                    "name": "vmextensioncopyCompute",
                     "count": "[length(parameters('virtualMachines'))]"
                   },
                   "properties": {
